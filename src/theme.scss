@@ -1,0 +1,77 @@
+// Custom CSS variables for Clash of Clans theme
+
+// Custom CSS variables for sober dark theme
+:root {
+  // Dark background colors - more subtle
+  --clash-bg-primary: #1e1e1e;
+  --clash-bg-secondary: #2a2a2a;
+  --clash-bg-tertiary: #3a3a3a;
+  --clash-bg-card: #252525;
+  --clash-bg-hover: #333333;
+  
+  // Text colors
+  --clash-text-primary: #e0e0e0;
+  --clash-text-secondary: #a0a0a0;
+  --clash-text-muted: #707070;
+  
+  // Accent colors - more muted versions
+  --clash-orange: #d97706;
+  --clash-orange-light: #f59e0b;
+  --clash-orange-dark: #b45309;
+  
+  --clash-pink: #be185d;
+  --clash-pink-light: #ec4899;
+  --clash-pink-dark: #9d174d;
+  
+  --clash-purple: #7c3aed;
+  --clash-purple-light: #a855f7;
+  --clash-purple-dark: #6d28d9;
+  
+  --clash-blue: #1d4ed8;
+  --clash-blue-light: #3b82f6;
+  --clash-blue-dark: #1e40af;
+  
+  // Subtle gradients - much more toned down
+  --clash-gradient-primary: linear-gradient(135deg, var(--clash-orange) 0%, var(--clash-orange-dark) 100%);
+  --clash-gradient-secondary: linear-gradient(135deg, var(--clash-purple) 0%, var(--clash-purple-dark) 100%);
+  --clash-gradient-accent: linear-gradient(135deg, var(--clash-blue) 0%, var(--clash-blue-dark) 100%);
+  
+  // Subtle shadows
+  --clash-shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.2);
+  --clash-shadow-md: 0 2px 6px rgba(0, 0, 0, 0.25);
+  --clash-shadow-lg: 0 4px 12px rgba(0, 0, 0, 0.3);
+  --clash-shadow-glow: 0 0 8px rgba(217, 119, 6, 0.15);
+  
+  // Border radius
+  --clash-radius-sm: 4px;
+  --clash-radius-md: 6px;
+  --clash-radius-lg: 8px;
+  --clash-radius-xl: 12px;
+}
+
+// Global dark theme styles
+body {
+  background-color: var(--clash-bg-primary);
+  color: var(--clash-text-primary);
+  font-family: 'Roboto', 'Helvetica Neue', sans-serif;
+}
+
+// Custom scrollbar
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--clash-bg-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--clash-orange);
+  border-radius: var(--clash-radius-sm);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--clash-orange-light);
+}
+
+// Material Design component overrides will be added when Material components are used
